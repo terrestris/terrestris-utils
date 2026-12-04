@@ -25,7 +25,7 @@ Note that log4j2 is used for logging, make sure you add that dependency to your 
 
 Artifacts are deployed manually to the terrestris Reposilite instance (`https://maven.terrestris.de/public-releases`).
 
-Add a server entry with a Reposilite token that has write access to your `~/.m2/settings.xml` the id `reposilite-repository-public-releases`:
+Add a server entry with a Reposilite token that has write access to your `~/.m2/settings.xml` for the id `reposilite-repository-public-releases`:
 
 ```xml
 <server>
