@@ -15,7 +15,7 @@ a small `XmlUtils` class with a couple of StAX and DOM utility functions.
             <dependency>
                 <groupId>de.terrestris</groupId>
                 <artifactId>terrestris-utils</artifactId>
-                <version>0.3.1</version>
+                <version>1.2.1</version>
             </dependency>
 ```
 
@@ -23,18 +23,13 @@ Note that log4j2 is used for logging, make sure you add that dependency to your 
 
 # Deployment
 
-Artifacts are deployed manually to the terrestris Reposilite instance (`https://maven.terrestris.de/releases` and `https://maven.terrestris.de/snapshots`).
+Artifacts are deployed manually to the terrestris Reposilite instance (`https://maven.terrestris.de/public-releases`).
 
-Add a server entry with a Reposilite token that has write access to your `~/.m2/settings.xml` for each of the ids `reposilite-repository-releases` and `reposilite-repository-snapshots`:
+Add a server entry with a Reposilite token that has write access to your `~/.m2/settings.xml` for the id `reposilite-repository-public-releases`:
 
 ```xml
 <server>
-  <id>reposilite-repository-releases</id>
-  <username>YOUR_USER</username>
-  <password>YOUR_TOKEN</password>
-</server>
-<server>
-  <id>reposilite-repository-snapshots</id>
+  <id>reposilite-repository-public-releases</id>
   <username>YOUR_USER</username>
   <password>YOUR_TOKEN</password>
 </server>
