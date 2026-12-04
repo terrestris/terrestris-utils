@@ -19,65 +19,25 @@
 
   <distributionManagement>
     <repository>
-      <id>reposilite-repository-releases</id>
+      <id>reposilite-repository-public-releases</id>
       <name>terrestris Maven repository</name>
-      <url>https://maven.terrestris.de/releases</url>
+      <url>https://maven.terrestris.de/public-releases</url>
     </repository>
-    <snapshotRepository>
-      <id>reposilite-repository-snapshots</id>
-      <name>terrestris Maven repository</name>
-      <url>https://maven.terrestris.de/snapshots</url>
-    </snapshotRepository>
   </distributionManagement>
 
   <repositories>
     <repository>
-      <id>reposilite-repository-releases</id>
+      <id>reposilite-repository-maven-proxy</id>
       <name>terrestris Maven repository</name>
-      <url>https://maven.terrestris.de/releases</url>
-      <releases>
-        <enabled>true</enabled>
-        <updatePolicy>never</updatePolicy>
-      </releases>
-      <snapshots>
-        <enabled>false</enabled>
-      </snapshots>
-    </repository>
-    <repository>
-      <id>reposilite-repository-snapshots</id>
-      <name>terrestris Maven repository</name>
-      <url>https://maven.terrestris.de/snapshots</url>
-      <releases>
-        <enabled>false</enabled>
-      </releases>
-      <snapshots>
-        <enabled>true</enabled>
-      </snapshots>
+      <url>https://maven.terrestris.de/maven-proxy</url>
     </repository>
   </repositories>
 
   <pluginRepositories>
     <pluginRepository>
-      <id>reposilite-repository-releases</id>
+      <id>reposilite-repository-maven-proxy</id>
       <name>terrestris Maven repository</name>
-      <url>https://maven.terrestris.de/releases</url>
-      <releases>
-        <enabled>true</enabled>
-      </releases>
-      <snapshots>
-        <enabled>false</enabled>
-      </snapshots>
-    </pluginRepository>
-    <pluginRepository>
-      <id>reposilite-repository-snapshots</id>
-      <name>terrestris Maven repository</name>
-      <url>https://maven.terrestris.de/snapshots</url>
-      <releases>
-        <enabled>false</enabled>
-      </releases>
-      <snapshots>
-        <enabled>true</enabled>
-      </snapshots>
+      <url>https://maven.terrestris.de/maven-proxy</url>
     </pluginRepository>
   </pluginRepositories>
 
