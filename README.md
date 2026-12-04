@@ -29,7 +29,7 @@ Add a server entry with a Reposilite token that has write access to your `~/.m2/
 
 ```xml
 <server>
-  <id>reposilite-repository-reposilite-repository-public-releases</id>
+  <id>reposilite-repository-public-releases</id>
   <username>YOUR_USER</username>
   <password>YOUR_TOKEN</password>
 </server>
